@@ -1,0 +1,14 @@
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\bin\Debug\net10.0\UAS_Project_Visual.exe
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\bin\Debug\net10.0\UAS_Project_Visual.deps.json
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\bin\Debug\net10.0\UAS_Project_Visual.runtimeconfig.json
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\bin\Debug\net10.0\UAS_Project_Visual.dll
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\bin\Debug\net10.0\UAS_Project_Visual.pdb
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\obj\Debug\net10.0\UAS_Project_Visual.GeneratedMSBuildEditorConfig.editorconfig
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\obj\Debug\net10.0\UAS_Project_Visual.AssemblyInfoInputs.cache
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\obj\Debug\net10.0\UAS_Project_Visual.AssemblyInfo.vb
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\obj\Debug\net10.0\UAS_Project_Visual.vbproj.CoreCompileInputs.cache
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\obj\Debug\net10.0\UAS_Project_Visual.dll
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\obj\Debug\net10.0\refint\UAS_Project_Visual.dll
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\obj\Debug\net10.0\UAS_Project_Visual.pdb
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\obj\Debug\net10.0\UAS_Project_Visual.genruntimeconfig.cache
+D:\KULIAH\SEMESTER 3\UAS\visual\UAS_Project_Visual\UAS_Project_Visual\obj\Debug\net10.0\ref\UAS_Project_Visual.dll
